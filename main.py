@@ -1,5 +1,5 @@
 from svgwrite import Drawing
-from main_library import drawSquare, drawCircle, saveSvg
+from drawLib import drawSquare, drawCircle, saveSvg
 
 
 def showOptions() -> None:
